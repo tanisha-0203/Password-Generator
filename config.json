@@ -1,1 +1,1 @@
-{"length": 12, "upper": true, "lower": true, "digits": true, "symbols": true, "exclude_sim": true, "exclude_amb": false}
+{"length": 20, "upper": true, "lower": true, "digits": true, "symbols": false, "exclude_sim": true, "exclude_amb": false}
